@@ -1,20 +1,21 @@
-# ETF sleeves (2026-11-27)
+# ETF sleeves (2026-11-30)
 
 Paper only, simulated fills on live Alpaca quotes (options at the ask/bid). Four $200 sleeves. Goal +5-8% a day is a stretch target; it is tracked, not expected.
 
 | Sleeve | Equity | Today | Since start | Goal at 5%/day | Goal at 8%/day | Holding |
 |---|---|---|---|---|---|---|
-| QLD | $94.12 | +4.0% | -52.9% | $645.02 | $1268.24 | cash |
-| SSO | $209.23 | +1.2% | +4.6% | $645.02 | $1268.24 | cash |
-| USD | $155.43 | +0.0% | -22.3% | $645.02 | $1268.24 | cash |
-| NVDL | $159.55 | -0.0% | -20.2% | $645.02 | $1268.24 | 5.09 sh @ 13.45 (stop 8.54) |
-| **All** | **$618.33** | +1.0% | -22.7% | $2580.08 | $5072.94 | |
+| QLD | $94.09 | -0.0% | -53.0% | $677.27 | $1369.70 | 1.02 sh @ 73.67 (stop 65.98) |
+| SSO | $209.23 | +0.0% | +4.6% | $677.27 | $1369.70 | cash |
+| USD | $155.43 | +0.0% | -22.3% | $677.27 | $1369.70 | cash |
+| NVDL | $161.48 | +1.2% | -19.3% | $677.27 | $1369.70 | 5.09 sh @ 13.45 (stop 8.54) |
+| **All** | **$620.23** | +0.3% | -22.5% | $2709.08 | $5478.78 | |
 
-Trading days: 24. Closed trades: 23, 10 won, P&L $-181.62.
+Trading days: 25. Closed trades: 23, 10 won, P&L $-181.62.
 
 ## Trades
 | Date | Sleeve | Action | What | Qty | Price | P&L | Why |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 | QLD | buy | QLD | 1.0181 | 73.67 |  | learning trade: lowest RSI(2) 100 on QQQ |
 | 2026-11-27 | NVDL | buy | NVDL | 5.0874 | 13.45 |  | learning trade: lowest RSI(2) 0 on NVDA |
 | 2026-11-27 | SSO | sell | SSO | 1.2563 | 61.68 | +2.49 | target: above prior day's high |
 | 2026-11-27 | QLD | sell | QLD | 1.0935 | 70.64 | +2.25 | target: above prior day's high |
@@ -54,4 +55,3 @@ Trading days: 24. Closed trades: 23, 10 won, P&L $-181.62.
 | 2026-11-03 | USD | buy | USD | 1.077 | 69.63 |  | learning trade: lowest RSI(2) 44 on SMH |
 | 2026-11-02 | SSO | buy | SSO | 2.2345 | 67.13 |  | RSI2+IBS on SPY |
 | 2026-10-30 | QLD | buy | QLD | 0.9166 | 81.82 |  | learning trade: lowest RSI(2) 0 on QQQ |
-| 2026-10-30 | NVDL | sell | NVDL | 2.3411 | 29.14 | -6.79 | stop |
