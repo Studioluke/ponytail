@@ -10,9 +10,16 @@
   {
    "date": "2026-12-01",
    "symbol": "ALL",
-   "event": "ISM Manufacturing",
+   "event": "ISM Manufacturing + JOLTS",
    "timing": "10:00",
-   "source": "standard first-business-day schedule (unconfirmed)"
+   "source": "Investing.com/Yahoo 2026-12-01 premarket: ISM and job openings data today"
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "ALL",
+   "event": "Jensen Huang Senate testimony",
+   "timing": "intraday",
+   "source": "Investing.com / Premarket Daily 2026-12-01 (time unconfirmed)"
   }
  ],
  "watchlist": [
