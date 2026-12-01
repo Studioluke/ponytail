@@ -1,0 +1,3927 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T08:20-05:00",
+ "regime": "mixed / range",
+ "regime_notes": [
+  "SPY trend down, gap +0.54%, 5d +6.00%",
+  "QQQ trend down, gap n/a, 5d +7.92%"
+ ],
+ "events": [
+  {
+   "date": "2026-12-01",
+   "symbol": "ALL",
+   "event": "ISM Manufacturing",
+   "timing": "10:00",
+   "source": "standard first-business-day schedule (unconfirmed)"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "SPY",
+   "verdict": "caution",
+   "why": [
+    "volatility expanding (ATR 2.19% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 732.13,
+   "price": 736.08,
+   "gap": 0.0053952166964883475,
+   "ret_5d": 0.06001332020617367,
+   "ret_20d": -0.031215264912930807,
+   "sma20": 737.21775,
+   "sma50": 756.6673,
+   "trend": "down",
+   "atr_pct": 0.02194721468279443,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:19:12.936497901Z",
+   "news": [],
+   "traded": true,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "QQQ",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 3.33% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 658.03,
+   "price": 657.96,
+   "gap": null,
+   "ret_5d": 0.07917999179991786,
+   "ret_20d": -0.04707909751788453,
+   "sma20": 662.0052499999999,
+   "sma50": 704.4887,
+   "trend": "down",
+   "atr_pct": 0.03330286721621466,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T21:18:08.65585345Z",
+   "news": [],
+   "traded": true,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "AAPL",
+   "verdict": "ok",
+   "why": [
+    "nothing unusual"
+   ],
+   "prior_close": 352.57,
+   "price": 352.09,
+   "gap": -0.0013614317724139902,
+   "ret_5d": 0.02670355270821201,
+   "ret_20d": 0.022623778170954623,
+   "sma20": 349.643,
+   "sma50": 343.86620000000005,
+   "trend": "up",
+   "atr_pct": 0.02115284097585485,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:17:15.591620753Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:30Z",
+     "headline": "Apple Updates Legal Complaint Against OpenAI",
+     "source": "fiscal.ai",
+     "url": "https://www.milanofinanza.it/news/apple-si-scalda-la-battaglia-legale-con-openai-la-mela-accusa-la-madre-di-chatgpt-di-furto-di-segreti-202612011043421658",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:01:57Z",
+     "headline": "Apple Partners with Global News Publishers for Siri AI",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful-fdf04d1f26355b63a06bf4de40250729",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:01:57Z",
+     "headline": "Apple Launches New (RED) Collection for World AIDS Day",
+     "source": "fiscal.ai",
+     "url": "https://www.streetinsider.com/news.php?id=27411192&classic=1",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.06
+  },
+  {
+   "symbol": "MSFT",
+   "verdict": "caution",
+   "why": [
+    "volatility expanding (ATR 3.30% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 486.14,
+   "price": 484.45,
+   "gap": -0.0034763648331755936,
+   "ret_5d": 0.0016483290064697176,
+   "ret_20d": -0.0686437917888002,
+   "sma20": 513.57425,
+   "sma50": 519.3768,
+   "trend": "down",
+   "atr_pct": 0.03298579480337821,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:13:19.541496841Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:27Z",
+     "headline": "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry-to-accelerate-enterprise-agentic-ai-adoption-302953789.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T21:31:38Z",
+     "headline": "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
+     "source": "fiscal.ai",
+     "url": "https://directorsclub.news/2026/11/30/anywherenow-advances-ai-to-human-customer-service-with-tendfor-3-21/",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:28Z",
+     "headline": "TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411960/0/en/tierpoint-earns-azure-expert-msp-designation-expands-azure-managed-services.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:28Z",
+     "headline": "Densitas Launches radVox\u00ae Assist for Dragon Copilot on Microsoft Marketplace",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/densitas-radvox-assist-now-available-in-the-microsoft-marketplace-302951343.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T13:01:28Z",
+     "headline": "Microsoft Threat Intelligence Reports on AI-Powered Hacking Framework",
+     "source": "fiscal.ai",
+     "url": "https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.36
+  },
+  {
+   "symbol": "GOOGL",
+   "verdict": "ok",
+   "why": [
+    "nothing unusual"
+   ],
+   "prior_close": 294.89,
+   "price": 294.6,
+   "gap": -0.0009834175455253336,
+   "ret_5d": 0.11019501543558463,
+   "ret_20d": 0.053554841014648025,
+   "sma20": 283.35900000000004,
+   "sma50": 315.702,
+   "trend": "mixed",
+   "atr_pct": 0.041797667895534886,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:15:45.654292972Z",
+   "news": [],
+   "traded": true,
+   "in_play": 0.02
+  },
+  {
+   "symbol": "NVDA",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +3.20% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 152.39,
+   "price": 157.26,
+   "gap": 0.03195747752477196,
+   "ret_5d": 0.21281337047353754,
+   "ret_20d": -0.2557628443055284,
+   "sma20": 166.726,
+   "sma50": 200.9021,
+   "trend": "down",
+   "atr_pct": 0.09564275871120151,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:17:49.341340397Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:32Z",
+     "headline": "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:31:51Z",
+     "headline": "NVIDIA Announces New Infrastructure and Software for AI Agents",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:31:51Z",
+     "headline": "NVIDIA Launches Space Computing Platform with SpaceX",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412679/0/en/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:31:51Z",
+     "headline": "NVIDIA Unveils Nemotron 4 Open Model Family",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T19:01:22Z",
+     "headline": "NVIDIA Announces Massive AI Infrastructure Buildout in Israel",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006162635/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.58,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "META",
+   "verdict": "caution",
+   "why": [
+    "headline catalyst overnight"
+   ],
+   "prior_close": 632.47,
+   "price": 635.75,
+   "gap": 0.005186016728066178,
+   "ret_5d": 0.12691540161071924,
+   "ret_20d": 0.02864066616790817,
+   "sma20": 616.4939999999999,
+   "sma50": 670.7274000000001,
+   "trend": "mixed",
+   "atr_pct": 0.03682501033363526,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:14:10.796269833Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:32:31Z",
+     "headline": "Scotiabank Upgrades Meta Platforms to Sector Outperform",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/scotiabank-upgrades-meta-platforms-to-sector-outperform-from-sector-perform-price-target-is-750-ce7851dfdd8af52d",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T11:31:24Z",
+     "headline": "Meta Commits to Simplifying Illegal Content Reporting for EU Users",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/eu-says-meta-agreed-to-make-it-easier-to-flag-suspected-illegal-content-ce7851dedc8bf32d",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.39
+  },
+  {
+   "symbol": "AMZN",
+   "verdict": "skip",
+   "why": [
+    "premarket gap -0.79% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 258.13,
+   "price": 256.08,
+   "gap": -0.007941734784798427,
+   "ret_5d": 0.044574388442627955,
+   "ret_20d": 0.07399779483658908,
+   "sma20": 258.631,
+   "sma50": 255.2873,
+   "trend": "mixed",
+   "atr_pct": 0.03907776258917158,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:14:20.930967797Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:32:38Z",
+     "headline": "Amazon Announces $13 Billion Convertible Senior Notes Offering",
+     "source": "fiscal.ai",
+     "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-plans-13-0-billion-convertible-notes-offering-due-2030",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:32:01Z",
+     "headline": "PwC and AWS Announce Three-Year Strategic AI Collaboration",
+     "source": "fiscal.ai",
+     "url": "https://cioinfluence.com/machine-learning/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration/",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T21:31:40Z",
+     "headline": "Teamsters Organize Rallies at Amazon Facilities on Cyber Monday",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261130ph08575/amazon-teamsters-take-action-on-cyber-monday",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:01:32Z",
+     "headline": "eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411800/0/en/egain-brings-trusted-knowledge-to-amazon-quick-and-amazon-bedrock.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:29Z",
+     "headline": "Amazon Unveils AWS Quick AI-Powered Productivity Suite",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/amazon-unveils-ai-powered-word-processor-spreadsheet-apps-to-challenge-microsoft-e3ff1421b1585dceb1f1ec6a9177b160",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.2,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "TSLA",
+   "verdict": "caution",
+   "why": [
+    "headline catalyst overnight",
+    "volatility expanding (ATR 4.70% of price)"
+   ],
+   "prior_close": 413.46,
+   "price": 415.26,
+   "gap": 0.004353504571179778,
+   "ret_5d": 0.19417728099818032,
+   "ret_20d": 0.03416708354177089,
+   "sma20": 382.68175,
+   "sma50": 378.8445,
+   "trend": "up",
+   "atr_pct": 0.0470342613899427,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:15:31.905314751Z",
+   "news": [
+    {
+     "time": "2026-11-30T14:31:20Z",
+     "headline": "CLSA Raises Tesla Price Target to $520",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006143099/tesla-price-target-raised-to-520-00-share-from-400",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T12:32:17Z",
+     "headline": "Norway Wealth Fund to Vote Against Elon Musk's Compensation Package",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/tesla-ceo-elon-musk-s-compensation-package-to-see-opposition-vote-by-norway-wealth-fund-ce7851dedc8df621",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.59
+  },
+  {
+   "symbol": "AMD",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +2.89% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 427.66,
+   "price": 440,
+   "gap": 0.028854697657017203,
+   "ret_5d": 0.007918925288710854,
+   "ret_20d": -0.15348376880443382,
+   "sma20": 478.08900000000006,
+   "sma50": 543.2292,
+   "trend": "down",
+   "atr_pct": 0.10789946619811461,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:16:48.953737916Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:31:18Z",
+     "headline": "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006134000/nvidia-and-amd-join-forces-to-back-uk-quantum-computing",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.52,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "IWM",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 2.10% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 273.55,
+   "price": 273.55,
+   "gap": null,
+   "ret_5d": 0.0655578061701465,
+   "ret_20d": -0.02083258760783191,
+   "sma20": 273.596,
+   "sma50": 276.7153,
+   "trend": "down",
+   "atr_pct": 0.020991200355119227,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.852643448Z",
+   "news": [],
+   "traded": true,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "DIA",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 1.71% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 507.57,
+   "price": 507.57,
+   "gap": null,
+   "ret_5d": 0.0547347422230533,
+   "ret_20d": -0.01823984526112188,
+   "sma20": 511.00550000000004,
+   "sma50": 514.8583,
+   "trend": "down",
+   "atr_pct": 0.017058871541997016,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:57.823253891Z",
+   "news": [],
+   "traded": true,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "NFLX",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 61.53,
+   "price": 61.53,
+   "gap": null,
+   "ret_5d": 0.08403805496828753,
+   "ret_20d": -0.00901916572717032,
+   "sma20": 61.596500000000006,
+   "sma50": 65.749,
+   "trend": "down",
+   "atr_pct": 0.03139003041489635,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.713456394Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:42Z",
+     "headline": "Netflix-Produced Series 'Blind Sherlock' Wins Rose d'Or Award",
+     "source": "fiscal.ai",
+     "url": "https://markets.businessinsider.com/news/stocks/winners-of-the-65th-rose-d-or-awards-announced-1036811555",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T12:31:42Z",
+     "headline": "Italian Court Orders Removal of Scene from Netflix Film",
+     "source": "fiscal.ai",
+     "url": "https://www.manilatimes.net/2026/12/01/entertainment-lifestyle/show-times/italy-fines-netflix-over-joke-about-michelangelos-david-genitals/2480934",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T00:01:44Z",
+     "headline": "Netflix Announces Strategic Restructuring and New Film Leadership",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/netflix-taps-seasoned-wbd-execs-for-new-film-label-d7966ebe6ae55149851683ae49d13875",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T19:01:37Z",
+     "headline": "Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261130sf05207/netflix-co-ceo-ted-sarandos-to-participate-in-the-ubs-global-tmt-conference",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "AVGO",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +2.13% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 324.48,
+   "price": 331.4,
+   "gap": 0.021326429980276007,
+   "ret_5d": 0.0665088990780458,
+   "ret_20d": -0.0051355950391683836,
+   "sma20": 325.26425,
+   "sma50": 339.208,
+   "trend": "down",
+   "atr_pct": 0.0657227387996619,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:18:05.024800205Z",
+   "news": [
+    {
+     "time": "2026-11-30T19:01:29Z",
+     "headline": "Morgan Stanley Names Broadcom as Top Semiconductor Pick",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/marketwatch/2026113044/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T12:31:17Z",
+     "headline": "Morgan Stanley Adds Broadcom to High-Conviction Buy List",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.57,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "COST",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 1079.44,
+   "price": 1078.79,
+   "gap": null,
+   "ret_5d": -0.022565105581513145,
+   "ret_20d": 0.06609252162920254,
+   "sma20": 1080.85775,
+   "sma50": 1005.8086999999999,
+   "trend": "mixed",
+   "atr_pct": 0.016219058030089675,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:55:58.523298985Z",
+   "news": [
+    {
+     "time": "2026-11-30T19:01:57Z",
+     "headline": "BTIG Adjusts Price Target on Costco Wholesale to $1,275 From $1,125",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/btig-adjusts-price-target-on-costco-wholesale-to-1-275-from-1-125-ce7851ded18ef32d",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T09:02:13Z",
+     "headline": "Costain Selected for Thames Water's \u00a34 Billion Infrastructure Framework",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/costain-selected-for-thames-water-s-gbp4-billion-infrastructure-framework-ce7851deda8ef626",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:20Z",
+     "headline": "Caputo Flour Launches Signature \"00\" Baking Flour at Costco Locations in Texas",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/caputo-flour-brings-its-signature-00-baking-flour-to-all-59-costco-locations-across-texas-this-holiday-season-302949997.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": true,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "ORCL",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 110.39,
+   "price": 110.42,
+   "gap": null,
+   "ret_5d": 0.09134948096885798,
+   "ret_20d": -0.1552647689011326,
+   "sma20": 116.17750000000001,
+   "sma50": 128.4978,
+   "trend": "down",
+   "atr_pct": 0.06969122461920721,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:02:40.468096908Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:27Z",
+     "headline": "Oracle Collaborates with NVIDIA to Integrate Oracle AI Agent Memory with OpenShell",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T12:31:23Z",
+     "headline": "Brand Engagement Network's Cataneo MYDAS Platform Available on Oracle Cloud Marketplace",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/brand-engagement-networks-cataneo-mydas-platform-now-available-on-oracle-cloud-marketplace-302952325.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "CRM",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 193.56,
+   "price": 193.31,
+   "gap": null,
+   "ret_5d": 0.07140484888741283,
+   "ret_20d": -0.15531311368099499,
+   "sma20": 206.24075,
+   "sma50": 224.1133,
+   "trend": "down",
+   "atr_pct": 0.04115372125291532,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:02:07.779471078Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:32:05Z",
+     "headline": "Truist Securities Adjusts Price Target on Salesforce to $275 From $300",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/truist-securities-adjusts-price-target-on-salesforce-to-275-from-300-keeps-buy-rating-ce7851dfda8ff32c",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T11:32:10Z",
+     "headline": "Wells Fargo Adjusts Price Target on Salesforce",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-salesforce-to-215-from-250-ce7851dedd80f222",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T14:31:26Z",
+     "headline": "WhiteBridge Launches 'WhiteBridge for Salesforce' Integration",
+     "source": "fiscal.ai",
+     "url": "https://www.einpresswire.com/article/959829727/whitebridge-brings-verified-person-intelligence-to-salesforce-buying-committees",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "ADBE",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "earnings headline overnight; check whether it reports today",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 226.59,
+   "price": 226.21,
+   "gap": null,
+   "ret_5d": 0.04033424393379392,
+   "ret_20d": -0.09407484407484412,
+   "sma20": 236.08125,
+   "sma50": 241.2044,
+   "trend": "down",
+   "atr_pct": 0.0360169090805924,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:02:07.790548211Z",
+   "news": [
+    {
+     "time": "2026-11-30T21:31:49Z",
+     "headline": "Adobe Announces Q4 and Fiscal Year 2026 Earnings Release Date",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom/subject/earnings",
+     "earnings": true,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:43Z",
+     "headline": "Adobe Analytics Reports Record Black Friday Spending and Cyber Monday Forecast",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-3dd8d3918485543e80bf3dd23b2a7bc1",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "INTC",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +2.39% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 59.1,
+   "price": 60.51,
+   "gap": 0.02385786802030454,
+   "ret_5d": 0.1504769320615147,
+   "ret_20d": -0.10155062328975373,
+   "sma20": 57.283249999999995,
+   "sma50": 85.67030000000001,
+   "trend": "mixed",
+   "atr_pct": 0.0773326081701716,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:08:26.137768364Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:30Z",
+     "headline": "HPE Launches Fault-Tolerant Systems Powered by Intel Xeon 6 Processors",
+     "source": "fiscal.ai",
+     "url": "https://www.varindia.com/news/hpe-announces-mission-critical-systems-with-analytics-and-enhanced-data-protection",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.31,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "QCOM",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 170.69,
+   "price": 170.69,
+   "gap": null,
+   "ret_5d": 0.13732675906183367,
+   "ret_20d": 0.03586600315572275,
+   "sma20": 167.51425,
+   "sma50": 175.9334,
+   "trend": "mixed",
+   "atr_pct": 0.056857460894018406,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.503773039Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:24Z",
+     "headline": "Qualcomm Ventures Participates in $93.5 Million Funding Round for Tacit",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:01:40Z",
+     "headline": "Sonatus Collaborates with Qualcomm on In-Vehicle AI Use Cases",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom/industry/automotive",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:36Z",
+     "headline": "Quectel Partners with Canonical to Certify Ubuntu on Qualcomm-Powered Platforms",
+     "source": "fiscal.ai",
+     "url": "https://businessnewsthisweek.com/business/strategic-partnership-targets-iot-growth/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MU",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +2.16% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 690.34,
+   "price": 705.25,
+   "gap": 0.021598053133238704,
+   "ret_5d": 0.16054737408378728,
+   "ret_20d": -0.21957561300971096,
+   "sma20": 718.70775,
+   "sma50": 882.3508,
+   "trend": "down",
+   "atr_pct": 0.10155658288462413,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:15:07.729730931Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.46,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "TXN",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "volatility expanding (ATR 6.15% of price)"
+   ],
+   "prior_close": 284.41,
+   "price": 284.41,
+   "gap": null,
+   "ret_5d": 0.07751468081075985,
+   "ret_20d": -0.05546145926737733,
+   "sma20": 291.0685,
+   "sma50": 287.8561,
+   "trend": "mixed",
+   "atr_pct": 0.06148819360380137,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:57.085728641Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:03:13Z",
+     "headline": "Texas Instruments Receives Price Target Upgrade",
+     "source": "fiscal.ai",
+     "url": "https://br.advfn.com/noticias/acoes-estrangeiras",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:31:33Z",
+     "headline": "Texas Instruments' US Manufacturing Expansion Highlighted in NVIDIA Infrastructure Initiative",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:19Z",
+     "headline": "Bernstein Maintains Hold Rating on Texas Instruments",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006145274/bernstein-maintains-texas-instruments-txnus-with-hold-rating-maintains-target",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "AMAT",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 8.00% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 331.445,
+   "price": 331.445,
+   "gap": null,
+   "ret_5d": 0.09697330751791355,
+   "ret_20d": -0.1502935370574512,
+   "sma20": 349.74699999999996,
+   "sma50": 415.8369,
+   "trend": "down",
+   "atr_pct": 0.07999172454813662,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:57.434751934Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "LRCX",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 198.13,
+   "price": 198.13,
+   "gap": null,
+   "ret_5d": 0.07913943355119835,
+   "ret_20d": -0.17154146892182898,
+   "sma20": 210.3415,
+   "sma50": 259.46209999999996,
+   "trend": "down",
+   "atr_pct": 0.08294518029288131,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.097019858Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:31:25Z",
+     "headline": "Morgan Stanley Adds Lam Research to High-Conviction Buy List",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "KLAC",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 7.21% of price)"
+   ],
+   "prior_close": 146.01,
+   "price": 146.01,
+   "gap": null,
+   "ret_5d": 0.14778712365380087,
+   "ret_20d": -0.07489070518912766,
+   "sma20": 145.172,
+   "sma50": 165.69169999999997,
+   "trend": "mixed",
+   "atr_pct": 0.07211101000909914,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:56.034947709Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "ARM",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 9.86% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 171.3,
+   "price": 171.54,
+   "gap": null,
+   "ret_5d": 0.1252340132032712,
+   "ret_20d": -0.1682043313586481,
+   "sma20": 180.333,
+   "sma50": 231.15560000000002,
+   "trend": "down",
+   "atr_pct": 0.09863230756400634,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T21:02:43.176950186Z",
+   "news": [
+    {
+     "time": "2026-11-30T16:31:33Z",
+     "headline": "Arm Holdings plc to Invest in Nuvacore and Establish CPU Technology Partnership",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006155162/arm-plans-to-join-more-than-200-million-nuvacore-funding",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "SMCI",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +3.07% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 23.77,
+   "price": 24.5,
+   "gap": 0.03071098022717722,
+   "ret_5d": 0.0961494120359696,
+   "ret_20d": -0.2788228155339806,
+   "sma20": 26.257749999999998,
+   "sma50": 33.5826,
+   "trend": "down",
+   "atr_pct": 0.09697097181320993,
+   "vol_expanding": true,
+   "price_time": "2026-12-01T13:12:51.319025396Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:32:03Z",
+     "headline": "Supermicro Expands Data Center Building Block Solutions Portfolio",
+     "source": "fiscal.ai",
+     "url": "https://finviz.com/news/428254/supermicro-begins-high-volume-production-and-delivery-of-expanded-ai-data-centre-infrastructure-portfolio",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.57,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "PLTR",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 168.4,
+   "price": 170.88,
+   "gap": null,
+   "ret_5d": 0.17229376957883735,
+   "ret_20d": -0.08527973927213461,
+   "sma20": 164.32725,
+   "sma50": 182.2777,
+   "trend": "mixed",
+   "atr_pct": 0.052019002375296865,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:51:53.082454382Z",
+   "news": [
+    {
+     "time": "2026-12-01T13:01:32Z",
+     "headline": "Stifel Initiates Coverage of Palantir Technologies with Buy Rating",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006265110/stifel-initiates-palantir-technologies-at-buy-with-205-price-target",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:31:41Z",
+     "headline": "Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/bernstein-initiates-palantir-technologies-at-outperform-with-274-price-target-ce7851dfdd8af221",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "SNOW",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 291.47,
+   "price": 291.47,
+   "gap": null,
+   "ret_5d": 0.14349045685478345,
+   "ret_20d": -0.04558106028357167,
+   "sma20": 281.71825,
+   "sma50": 313.135,
+   "trend": "mixed",
+   "atr_pct": 0.054230035926265366,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:00:00.000220579Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:40Z",
+     "headline": "Barclays Analyst Adjusts Snowflake Price Target",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/ja/news/post/1006124022/barclays-maintains-snowflake-snowus-with-hold-rating-cuts-target-price",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "CRWD",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 235.2,
+   "price": 235.2,
+   "gap": null,
+   "ret_5d": 0.024724975492865564,
+   "ret_20d": -0.06068411909183502,
+   "sma20": 226.7485,
+   "sma50": 244.6087,
+   "trend": "mixed",
+   "atr_pct": 0.06374817784256559,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.91565922Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:41Z",
+     "headline": "CrowdStrike Expands Collaboration with NVIDIA to Enhance AI Security",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/crowdstrike-and-nvidia-bring-high-performance-ai-inference-to-falcon-guardian-64f987e79ee251ff9cd6f52f2a4c3aeb",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:35Z",
+     "headline": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR and Launches AI Security Innovations",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom/industry/technology/security",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "PANW",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 403.76,
+   "price": 403.76,
+   "gap": null,
+   "ret_5d": 0.17539518500189222,
+   "ret_20d": 0.10322968468222293,
+   "sma20": 340.89225,
+   "sma50": 366.7928,
+   "trend": "mixed",
+   "atr_pct": 0.0544382801664355,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:58.505330941Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:26Z",
+     "headline": "Palo Alto Networks Collaborates with NVIDIA to Accelerate AI Agent Security",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T20:01:46Z",
+     "headline": "Palo Alto Networks Executive Comments on Surge in Cyber Breaches",
+     "source": "fiscal.ai",
+     "url": "https://www.pymnts.com/cybersecurity/2026/cybersecurity-firms-turn-down-work-as-breeches-jump-100percent/",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:52Z",
+     "headline": "Palo Alto Networks Unit 42 Reports on Rise of AI-Driven Cyberattacks",
+     "source": "fiscal.ai",
+     "url": "https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "NOW",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 90.63,
+   "price": 90.63,
+   "gap": null,
+   "ret_5d": 0.03399885909868794,
+   "ret_20d": -0.13784246575342474,
+   "sma20": 97.736,
+   "sma50": 123.0957,
+   "trend": "down",
+   "atr_pct": 0.04891158714396054,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.879438973Z",
+   "news": [
+    {
+     "time": "2026-11-30T21:31:44Z",
+     "headline": "Kiteworks Announces Integration with ServiceNow AI Platform",
+     "source": "fiscal.ai",
+     "url": "https://www.einpresswire.com/article/958567049/kiteworks-servicenow",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "SHOP",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 136.74,
+   "price": 136.74,
+   "gap": null,
+   "ret_5d": 0.10501434401389953,
+   "ret_20d": -0.13161654970945924,
+   "sma20": 142.5,
+   "sma50": 153.8211,
+   "trend": "down",
+   "atr_pct": 0.06134687310641677,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:58.179118025Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:02:17Z",
+     "headline": "DZ Bank Upgrades Shopify to Buy From Hold",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/dz-bank-upgrades-shopify-to-buy-from-hold-price-target-is-ca-220-12-ce7851dedc80f021",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:31:36Z",
+     "headline": "Avalara Integrates Automated Tax Compliance Platform with Shopify",
+     "source": "fiscal.ai",
+     "url": "https://technologymagazine.com/news/inside-avalaras-playbook-for-defensible-agentic-ai",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:26Z",
+     "headline": "iDenfy Earns Built for Shopify Status",
+     "source": "fiscal.ai",
+     "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/plentisoft/idenfy-earns-built-for-shopify-status-for-its-id-verification-app/2479962",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "UBER",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 3.65% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 65.825,
+   "price": 65.825,
+   "gap": null,
+   "ret_5d": 0.03694076874606189,
+   "ret_20d": 0.009044224725990757,
+   "sma20": 67.78524999999999,
+   "sma50": 68.3918,
+   "trend": "down",
+   "atr_pct": 0.036482013998155274,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.578175177Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:01:59Z",
+     "headline": "Uber and Nuro Expand Autonomous Delivery Services",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/stock/UBER-US?chain_id=Name1K9-3FXPhg.1lgqeog&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FUBRL-US%22%7D",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "ABNB",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "volatility expanding (ATR 3.46% of price)"
+   ],
+   "prior_close": 178.09,
+   "price": 178.09,
+   "gap": null,
+   "ret_5d": 0.04509844194712587,
+   "ret_20d": 0.08350317890061754,
+   "sma20": 178.378,
+   "sma50": 170.3999,
+   "trend": "mixed",
+   "atr_pct": 0.03458724721850107,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:51.041927981Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:32:14Z",
+     "headline": "Truist Securities Raises Airbnb Price Target to $164",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/truist-lifts-price-target-on-airbnb-to-164-from-161-keeps-hold-rating-ce7851dfdd8ef120",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "COIN",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 103.93,
+   "price": 103.93,
+   "gap": null,
+   "ret_5d": 0.01892156862745109,
+   "ret_20d": -0.2746370742601898,
+   "sma20": 122.53,
+   "sma50": 156.36090000000002,
+   "trend": "down",
+   "atr_pct": 0.06894750587620788,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.147204218Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:32:11Z",
+     "headline": "Coinbase CFO to Participate in Goldman Sachs Financial Services Conference",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T23:01:28Z",
+     "headline": "Coinbase Global, Inc. Appoints Saqib Baig as Chief Accounting Officer",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/coinbase-global-inc-8-k-item-5-02-b269bd4eb9815efcb99d5a994e90e0b7",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:41Z",
+     "headline": "Hilbert Group Reports Impact of Deribit Outage on Investment Strategy",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/accesswire/1547097msn/hilbert-group-update-deribit-outage-hits-one-strategy-all-other-strategies-positive",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MSTR",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +8.52% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 79.59,
+   "price": 86.37,
+   "gap": 0.08518658122879752,
+   "ret_5d": 0.022350674373795787,
+   "ret_20d": -0.3902551137669501,
+   "sma20": 105.96849999999999,
+   "sma50": 133.4013,
+   "trend": "down",
+   "atr_pct": 0.09911062050149876,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:08:14.482582106Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.86,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "DELL",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "volatility expanding (ATR 11.13% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 328.47,
+   "price": 326.88,
+   "gap": null,
+   "ret_5d": 0.1820144661556733,
+   "ret_20d": -0.22526092340350257,
+   "sma20": 335.40175,
+   "sma50": 446.57669999999996,
+   "trend": "down",
+   "atr_pct": 0.11126043256831455,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T21:34:12.167778769Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:58Z",
+     "headline": "Loop Capital Adjusts Price Target for Dell Technologies",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/loop-capital-adjusts-price-target-on-dell-technologies-to-500-from-700-ce7851dedc89f225",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:37Z",
+     "headline": "XGRIDS and BizzTech Utilize Dell Computing for Urban Digital Twin Infrastructure",
+     "source": "fiscal.ai",
+     "url": "https://www.newswire.ca/news-releases/building-spatial-intelligence-infrastructure-how-xgrids-3dgs-solutions-power-bizztech-s-urban-digital-twin-with-dell-computing-825663346.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "ANET",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 182.205,
+   "price": 182.205,
+   "gap": null,
+   "ret_5d": 0.08795342588446053,
+   "ret_20d": 0.07947745719533161,
+   "sma20": 180.31,
+   "sma50": 189.8166,
+   "trend": "mixed",
+   "atr_pct": 0.0752155147067471,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.087390796Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:31:49Z",
+     "headline": "Arista Networks Insider Executes Share Sale",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/arista-networks-insider-sold-shares-worth-2-182-627-according-to-a-recent-sec-filing-ce7851dedd89fe25",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MRVL",
+   "verdict": "skip",
+   "why": [
+    "premarket gap +3.56% is past the 0.75% gap rule, so the bot will skip it"
+   ],
+   "prior_close": 144.86,
+   "price": 150.01,
+   "gap": 0.035551567030235987,
+   "ret_5d": 0.18460972318763558,
+   "ret_20d": -0.2624236252545824,
+   "sma20": 148.5105,
+   "sma50": 211.0175,
+   "trend": "down",
+   "atr_pct": 0.09843494211159541,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:16:16.545614714Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:24Z",
+     "headline": "Morgan Stanley and Cantor Fitzgerald Adjust Price Targets for Marvell Technology",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marvell-technology-to-196-from-300-ce7851dedc89f222",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.36,
+   "skip_tag": "gap"
+  },
+  {
+   "symbol": "IBM",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 245.14,
+   "price": 245.14,
+   "gap": null,
+   "ret_5d": 0.09193763919821829,
+   "ret_20d": -0.049255352156376,
+   "sma20": 241.72674999999998,
+   "sma50": 237.38459999999998,
+   "trend": "up",
+   "atr_pct": 0.027261389992890354,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:58.645258387Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:23Z",
+     "headline": "Odine Named Red Hat Specialized Partner for Container Management",
+     "source": "fiscal.ai",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70269046-odine-named-red-hat-specialized-partner-for-container-management-008.htm",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "CSCO",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 3.97% of price)"
+   ],
+   "prior_close": 98.055,
+   "price": 98.055,
+   "gap": null,
+   "ret_5d": 0.08121071782997036,
+   "ret_20d": -0.061943939538888326,
+   "sma20": 97.26425,
+   "sma50": 104.9024,
+   "trend": "mixed",
+   "atr_pct": 0.039678897411802416,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.848535544Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:27Z",
+     "headline": "Cisco Collaborates with NVIDIA on AI Infrastructure and Cybersecurity",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T14:31:28Z",
+     "headline": "Cisco Launches Splunk SecOps on AWS",
+     "source": "fiscal.ai",
+     "url": "https://www.placera.se/pressmeddelanden/cisco-systems-cisco-launches-security-operations-solution-with-aws-for-the-agentic-era-20261130",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "WMT",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 129.95,
+   "price": 129.95,
+   "gap": null,
+   "ret_5d": 0.014917213370821525,
+   "ret_20d": 0.05214152700186214,
+   "sma20": 128.0125,
+   "sma50": 119.02120000000001,
+   "trend": "up",
+   "atr_pct": 0.02059308525256965,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.946132726Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:31:22Z",
+     "headline": "Morgan Stanley Removes Walmart from List",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "HD",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 355.97,
+   "price": 355.97,
+   "gap": null,
+   "ret_5d": 0.04922333244908206,
+   "ret_20d": 0.08118697606609171,
+   "sma20": 347.7935,
+   "sma50": 320.13439999999997,
+   "trend": "up",
+   "atr_pct": 0.02234036576115963,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.319692087Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:32:08Z",
+     "headline": "Stifel Adjusts Price Target on Home Depot to $320 From $322",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-home-depot-to-320-from-322-ce7851dedd80f124",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "LOW",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 236.8,
+   "price": 236.8,
+   "gap": null,
+   "ret_5d": 0.07209960384833058,
+   "ret_20d": 0.1326891801396728,
+   "sma20": 226.9045,
+   "sma50": 205.94459999999998,
+   "trend": "up",
+   "atr_pct": 0.0252292471042471,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:55.40792745Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:31:33Z",
+     "headline": "Morgan Stanley Adds Lowe's to High-Conviction Buy List",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/marketwatch/2026113017/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MCD",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 278.46,
+   "price": 278.46,
+   "gap": null,
+   "ret_5d": 0.018433179723502224,
+   "ret_20d": 0.07905138339920947,
+   "sma20": 275.9925,
+   "sma50": 255.18240000000003,
+   "trend": "up",
+   "atr_pct": 0.020226039133602196,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:53.265834415Z",
+   "news": [
+    {
+     "time": "2026-11-30T16:01:45Z",
+     "headline": "McDonald's Partners with Deliverect for McDelivery Operations",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/deliverect-partners-with-mcdonalds-to-support-mcdelivery-operations-in-key-markets-302951304.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "SBUX",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 109.22,
+   "price": 109.22,
+   "gap": null,
+   "ret_5d": 0.05864107783270334,
+   "ret_20d": 0.05373854317414373,
+   "sma20": 107.22274999999999,
+   "sma50": 100.9781,
+   "trend": "up",
+   "atr_pct": 0.025126219687655313,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.731625311Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "NKE",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 4.55% of price)"
+   ],
+   "prior_close": 36.26,
+   "price": 36.26,
+   "gap": null,
+   "ret_5d": 0.10078931390406809,
+   "ret_20d": -0.06280692685448441,
+   "sma20": 37.31875,
+   "sma50": 36.6738,
+   "trend": "mixed",
+   "atr_pct": 0.04552438736112204,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.692303721Z",
+   "news": [
+    {
+     "time": "2026-11-30T16:01:45Z",
+     "headline": "Nike Enters Multi-Year Offtake Agreement with Loop Industries",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/ticker/LOOP",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "TGT",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 171.01,
+   "price": 171.01,
+   "gap": null,
+   "ret_5d": 0.030304856006747816,
+   "ret_20d": 0.10879854762367902,
+   "sma20": 164.178,
+   "sma50": 158.2994,
+   "trend": "up",
+   "atr_pct": 0.03078767323548331,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:51.062638561Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:01:42Z",
+     "headline": "Target Announces Over $4 Million in Holiday Community Giving",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/target-gives-more-than-4m-to-communities-this-holiday-season-to-bring-joy-to-local-families-302952579.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "DIS",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "volatility expanding (ATR 2.43% of price)"
+   ],
+   "prior_close": 128.59,
+   "price": 128.59,
+   "gap": null,
+   "ret_5d": 0.09002288717470552,
+   "ret_20d": 0.158886085075703,
+   "sma20": 119.81775,
+   "sma50": 112.48719999999999,
+   "trend": "up",
+   "atr_pct": 0.024252052481308246,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.949392646Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:51Z",
+     "headline": "Daiwa Securities Raises Price Target for The Walt Disney Company",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/daiwa-securities-adjusts-price-target-on-walt-disney-to-145-from-133-ce7851dfda81f120",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:44Z",
+     "headline": "Disneyland Resort Announces 2027 Calendar of Events",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/disneyland-resort-presenta-experiencias-imperdibles-para-2027-con-espectaculos-nocturnos-nuevas-atracciones-celebraciones-de-temporada-y-mucho-mas-821989744.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "CMG",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 37.23,
+   "price": 37.23,
+   "gap": null,
+   "ret_5d": 0.046227342981593145,
+   "ret_20d": 0.16799999999999993,
+   "sma20": 35.794,
+   "sma50": 32.7633,
+   "trend": "up",
+   "atr_pct": 0.027675453743141103,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.962334673Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "LULU",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 101.105,
+   "price": 101.32,
+   "gap": null,
+   "ret_5d": -0.014763204053790724,
+   "ret_20d": -0.057735321528424866,
+   "sma20": 107.27525,
+   "sma50": 102.2474,
+   "trend": "mixed",
+   "atr_pct": 0.04430683801140258,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:38:03.892135736Z",
+   "news": [
+    {
+     "time": "2026-11-30T12:32:02Z",
+     "headline": "Lululemon Appoints Paula Conhain as Chief Communications Officer",
+     "source": "fiscal.ai",
+     "url": "https://www.finanznachrichten.de/nachrichten-aktien/lululemon-athletica-inc.htm",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "BKNG",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 149.9,
+   "price": 149.9,
+   "gap": null,
+   "ret_5d": 0.03386440444168559,
+   "ret_20d": 0.011948963748059205,
+   "sma20": 155.69575,
+   "sma50": 157.63389999999998,
+   "trend": "down",
+   "atr_pct": 0.033248356046888417,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:50.911493208Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "JPM",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 322.43,
+   "price": 322.43,
+   "gap": null,
+   "ret_5d": 0.03756978970571678,
+   "ret_20d": -0.04363172569259055,
+   "sma20": 331.92775,
+   "sma50": 334.27389999999997,
+   "trend": "down",
+   "atr_pct": 0.02215541800878154,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:55.165685438Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:38Z",
+     "headline": "Jefferies Adjusts Price Target on JPMorgan Chase",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-360-from-365-ce7851dfda81ff2c",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:27Z",
+     "headline": "JPMorgan Chase Launches Voluntary Investor Voting Program",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/jpmorganchase-launches-voluntary-investor-voting-program-0706c5695ef050c1bfb4c5baa9f810be",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T20:01:23Z",
+     "headline": "JPMorgan Chase Bank Acts as Administrative Agent for Sherwin-Williams Credit Agreement",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/sherwin-williams-co-8-k-item-1-01-f7b4ae0497e250dcbc1fb4546d8e302a",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T19:02:03Z",
+     "headline": "JPMorgan Deploys $10 Billion Into UK Defense Firms",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/jpmorgan-deploys-10-billion-into-uk-defense-firms-ce7851ded181f127",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:01:42Z",
+     "headline": "JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc",
+     "source": "fiscal.ai",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70256762-bodycote-plc-holding-s-in-company-008.htm",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "BAC",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 48.59,
+   "price": 48.59,
+   "gap": null,
+   "ret_5d": 0.03229233057148928,
+   "ret_20d": -0.028394321135772782,
+   "sma20": 49.533249999999995,
+   "sma50": 51.703,
+   "trend": "down",
+   "atr_pct": 0.021116925881280658,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.801503312Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:28Z",
+     "headline": "Rothschild & Co Redburn Initiates Coverage of Bank of America",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-bank-of-america-at-neutral-with-54-price-target-ce7851dedd80f726",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "WFC",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 81.37,
+   "price": 81.37,
+   "gap": null,
+   "ret_5d": 0.034715157680569764,
+   "ret_20d": -0.024691358024691357,
+   "sma20": 83.50874999999999,
+   "sma50": 82.7724,
+   "trend": "mixed",
+   "atr_pct": 0.02285854737618286,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.787635992Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:39Z",
+     "headline": "Wells Fargo Releases 2026 Impact of Women-Owned Businesses Report",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/wbec-metro-ny-and-greater-dmv-unites-two-regions-to-honor-women-owned-business-leaders-as-impact-award-winners-302953300.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T00:01:39Z",
+     "headline": "Wells Fargo Initiates Coverage of FedEx Freight",
+     "source": "fiscal.ai",
+     "url": "https://www.barchart.com/story/news/9064044/why-wells-fargo-is-betting-on-32-upside-in-fedex-freight-stock",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T12:32:04Z",
+     "headline": "Rothschild & Co Redburn Initiates Coverage of Wells Fargo",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/rothschild-co-redburn-initiates-wells-fargo-at-neutral-with-79-price-target-ce7851dedd80f72d",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "GS",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 829.79,
+   "price": 829.79,
+   "gap": null,
+   "ret_5d": 0.049277964644293126,
+   "ret_20d": -0.07191669742419671,
+   "sma20": 869.20425,
+   "sma50": 889.9798,
+   "trend": "down",
+   "atr_pct": 0.034884041229020085,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:55.967292636Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:43Z",
+     "headline": "UBS Upgrades Goldman Sachs to Buy",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/ubs-upgrades-goldman-sachs-to-buy-price-target-is-1-010-ce7851dedd81f322",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:27Z",
+     "headline": "The Goldman Sachs Group, Inc. Discloses Major Holding in LANXESS Aktiengesellschaft",
+     "source": "fiscal.ai",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-lanxess-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036812130",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T20:01:36Z",
+     "headline": "Goldman Sachs Releases Survey on European High-Net-Worth Investor Interest in Alternative Investments",
+     "source": "fiscal.ai",
+     "url": "https://www.milanofinanza.it/news/piu-dell-80-degli-investitori-ue-ad-alto-patrimonio-puntano-su-alternativi-negli-usa-solo-il-50-202611301611153869",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T13:01:56Z",
+     "headline": "The Goldman Sachs Group, Inc. Discloses Major Holdings in Adtran Holdings, Inc.",
+     "source": "fiscal.ai",
+     "url": "https://www.placera.se/pressmeddelanden/adtran-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261130",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "MS",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 172.14,
+   "price": 172.14,
+   "gap": null,
+   "ret_5d": 0.03861469771931936,
+   "ret_20d": -0.0662073828962001,
+   "sma20": 180.8835,
+   "sma50": 185.63060000000002,
+   "trend": "down",
+   "atr_pct": 0.03282004680575609,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:55.477257916Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:02:50Z",
+     "headline": "Morgan Stanley Downgrades Progressive to Underweight",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-progressive-to-underweight-from-equalweight-200-price-target-ce7851dedc81f627",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T13:02:50Z",
+     "headline": "Morgan Stanley Adjusts Price Target on Marvell Technology",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marvell-technology-to-196-from-300-ce7851dedc89f222",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:32:18Z",
+     "headline": "Morgan Stanley Initiates Coverage on MSG Rangers",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-initiates-coverage-on-msg-rangers-with-equal-weight-rating-290-price-target-ce7851dfdc88f227",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T00:01:49Z",
+     "headline": "Morgan Stanley Issues Updated Market Outlook and S&P 500 Forecast",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T22:31:39Z",
+     "headline": "Morgan Stanley Acts as Administrative Agent for Powerfleet Refinancing",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "C",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 117.05,
+   "price": 117.05,
+   "gap": null,
+   "ret_5d": 0.05764886599801211,
+   "ret_20d": -0.04558056099151997,
+   "sma20": 119.17750000000001,
+   "sma50": 123.8469,
+   "trend": "down",
+   "atr_pct": 0.02675596509428206,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.502383416Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:36Z",
+     "headline": "Citi Upgrades Sanofi Stock Recommendation",
+     "source": "fiscal.ai",
+     "url": "https://www.abcbourse.com/marches/sanofi-releve-a-acheter-par-citi-l-objectif-porte-a-120-euros_706825",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T11:31:36Z",
+     "headline": "Citi Serves as Lead Financial Advisor for Targa Resources' Acquisition of Kinetik Holdings",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411751/14074/en/targa-resources-corp-to-acquire-kinetik-holdings-inc-in-an-immediately-accretive-transaction.html",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T20:01:35Z",
+     "headline": "Dow Inc. to Participate in Citi's 2026 Basic Materials Conference",
+     "source": "fiscal.ai",
+     "url": "https://finviz.com/news/427926/dow-to-participate-in-citis-2026-basic-materials-conference",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "SCHW",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 93.8,
+   "price": 93.8,
+   "gap": null,
+   "ret_5d": 0.03968078031478606,
+   "ret_20d": 0.06566689388775271,
+   "sma20": 92.29400000000001,
+   "sma50": 94.01219999999999,
+   "trend": "mixed",
+   "atr_pct": 0.021889278099299445,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.695311122Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "V",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 428.9,
+   "price": 428.9,
+   "gap": null,
+   "ret_5d": 0.06577541435777645,
+   "ret_20d": 0.03716779919231983,
+   "sma20": 420.89475000000004,
+   "sma50": 399.6854,
+   "trend": "up",
+   "atr_pct": 0.019873929987009948,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.903354451Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:24Z",
+     "headline": "Visa Launches Visa Marketing 360 (VM360) Platform in Asia Pacific",
+     "source": "fiscal.ai",
+     "url": "https://www.kipost.net/news/articleViewAmp.html?idxno=343786",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MA",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 664.65,
+   "price": 664.65,
+   "gap": null,
+   "ret_5d": 0.061486864169927324,
+   "ret_20d": 0.04150996615268898,
+   "sma20": 652.6585,
+   "sma50": 615.6611,
+   "trend": "up",
+   "atr_pct": 0.01912284661099828,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.946461456Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:40Z",
+     "headline": "Guggenheim Announces Mastercard Price Target of $795.00",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006260565",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T13:01:23Z",
+     "headline": "Thredd and Creditstar Group Partner to Launch Monefit Mastercard in Estonia",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/thredd-partners-with-creditstar-group-to-power-monefit-credit-card-offering-12e318c5e95352b9a6a3616960aa410d",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "AXP",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 315.83,
+   "price": 315.83,
+   "gap": null,
+   "ret_5d": 0.046626458112407176,
+   "ret_20d": -0.010433638300539005,
+   "sma20": 318.2555,
+   "sma50": 313.8336,
+   "trend": "mixed",
+   "atr_pct": 0.01946006214916704,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.042426683Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:50Z",
+     "headline": "Rothschild & Co Redburn Adjusts Price Target on American Express to $355 From $360",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-price-target-on-american-express-to-355-from-360-ce7851dedd81fe22",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "PYPL",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 59.11,
+   "price": 59.11,
+   "gap": null,
+   "ret_5d": 0.10879759894954044,
+   "ret_20d": 0.03665380568221677,
+   "sma20": 58.161249999999995,
+   "sma50": 56.3808,
+   "trend": "up",
+   "atr_pct": 0.027805302462720827,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.809072092Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:37Z",
+     "headline": "PYMNTS Intelligence Releases Report on BNPL and AI Shopping Assistants in Collaboration with PayPal",
+     "source": "fiscal.ai",
+     "url": "https://www.pymnts.com/bnpl/2026/31-percent-of-shoppers-would-send-ai-to-another-store-for-buy-now-pay-later/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "HOOD",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 69.31,
+   "price": 69.31,
+   "gap": null,
+   "ret_5d": 0.11466709552910914,
+   "ret_20d": -0.18454026707453386,
+   "sma20": 75.10175000000001,
+   "sma50": 94.01460000000002,
+   "trend": "down",
+   "atr_pct": 0.06755879382484489,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.972316255Z",
+   "news": [
+    {
+     "time": "2026-12-01T03:01:57Z",
+     "headline": "Robinhood Plans January Launch of Weekend Trading for Stocks",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006172153/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "SOFI",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 13.48,
+   "price": 13.48,
+   "gap": null,
+   "ret_5d": 0.07883153261304532,
+   "ret_20d": -0.19570405727923634,
+   "sma20": 14.92475,
+   "sma50": 15.4074,
+   "trend": "down",
+   "atr_pct": 0.05582344213649854,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.579989572Z",
+   "news": [
+    {
+     "time": "2026-11-30T19:01:40Z",
+     "headline": "UBS Maintains Hold Rating and $22 Price Target for SoFi Technologies",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006145497/ubs-maintains-sofi-technologies-sofius-with-hold-rating-maintains-target",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:56Z",
+     "headline": "Rothschild & Co Redburn Initiates Coverage of SoFi Technologies with Hold Rating",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006246578/rothschild-co-redburn-initiates-sofi-technologies-sofius-with-hold-rating",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "LLY",
+   "verdict": "caution",
+   "why": [
+    "headline catalyst overnight"
+   ],
+   "prior_close": 1394.295,
+   "price": 1385.51,
+   "gap": -0.006300675251650567,
+   "ret_5d": 0.03419003115264796,
+   "ret_20d": -0.016030232673022726,
+   "sma20": 1400.41825,
+   "sma50": 1292.2722,
+   "trend": "mixed",
+   "atr_pct": 0.024728575065842258,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:12:29.601016668Z",
+   "news": [
+    {
+     "time": "2026-11-30T16:02:16Z",
+     "headline": "UBS Adjusts Eli Lilly Price Target to $1,720",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/ubs-adjusts-eli-lilly-price-target-to-1-720-from-1-625-maintains-buy-rating-ce7851dede8bf421",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T12:31:21Z",
+     "headline": "Biolojic Design Announces Multi-Target Collaboration with Lilly",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412738/0/en/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojic-s-ai-driven-design-platform.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T21:31:41Z",
+     "headline": "Eli Lilly Updates Prescribing Information for GLP-1 Medications",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261130ny08389/parker-waichman-llp-comments-on-new-naion-vision-loss-warnings-added-to-mounjaro-zepbound-and-trulicity",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:02:16Z",
+     "headline": "Eli Lilly Successfully Challenges SkinnyRx Advertising Claims",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3412099/0/en/in-national-advertising-division-challenge-skinnyrx-voluntarily-discontinues-claims-for-compounded-tirzepatide.html",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "UNH",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 4.37% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 355.01,
+   "price": 355.01,
+   "gap": null,
+   "ret_5d": 0.04405493632914759,
+   "ret_20d": -0.1275680723483732,
+   "sma20": 378.7565,
+   "sma50": 385.56199999999995,
+   "trend": "down",
+   "atr_pct": 0.04366577199032621,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:58.003617573Z",
+   "news": [
+    {
+     "time": "2026-12-01T01:01:34Z",
+     "headline": "UnitedHealth Group Announces New Women's Health Strategy",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/interviews/accelerating-whats-possible-the-intersection-of-science-innovation-and-f9a2250650ef5b7e96ef3557238964ce",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "JNJ",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 270.91,
+   "price": 270.91,
+   "gap": null,
+   "ret_5d": 0.000295388250932449,
+   "ret_20d": -0.008563586459286232,
+   "sma20": 275.694,
+   "sma50": 268.0026,
+   "trend": "mixed",
+   "atr_pct": 0.0206618434166328,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.908314765Z",
+   "news": [
+    {
+     "time": "2026-11-30T14:31:39Z",
+     "headline": "Johnson & Johnson Receives FDA Approval for Varipulse Pro Platform",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/dow-jones/202611304347/johnson-johnson-gets-fda-approval-for-platform-to-treat-heart-rythm-problem",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T13:01:27Z",
+     "headline": "Johnson & Johnson Announces Positive Phase 2b Results for ICOTYDE in Crohn's Disease",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T12:31:24Z",
+     "headline": "Johnson & Johnson Announces Over $850 Million in New U.S. Manufacturing and R&D Investments",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T13:01:23Z",
+     "headline": "Johnson & Johnson Announces Positive Phase 2b Results for JNJ-7528 in Atopic Dermatitis",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/news-releases/health-latest-news/health-latest-news-list/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "PFE",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 28.56,
+   "price": 28.56,
+   "gap": null,
+   "ret_5d": 0.04138559708295353,
+   "ret_20d": -0.06360655737704923,
+   "sma20": 28.91975,
+   "sma50": 28.893,
+   "trend": "mixed",
+   "atr_pct": 0.019582833133253298,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.692444667Z",
+   "news": [
+    {
+     "time": "2026-11-30T19:03:04Z",
+     "headline": "Jefferies Adjusts Pfizer Price Target to $37 From $36",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-pfizer-price-target-to-37-from-36-ce7851ded18ef220",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "MRK",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 142.03,
+   "price": 142.03,
+   "gap": null,
+   "ret_5d": 0.062303664921466106,
+   "ret_20d": -0.05022067674200881,
+   "sma20": 143.44175,
+   "sma50": 144.7556,
+   "trend": "down",
+   "atr_pct": 0.027637521248026035,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.501702024Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "ABBV",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 290.915,
+   "price": 290.915,
+   "gap": null,
+   "ret_5d": 0.015711467625648012,
+   "ret_20d": -0.013228634906636283,
+   "sma20": 291.489,
+   "sma50": 282.0161,
+   "trend": "mixed",
+   "atr_pct": 0.02160056570279488,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.709410574Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:46Z",
+     "headline": "AbbVie's ELAHERE\u00ae Receives Public Listing in Qu\u00e9bec and Saskatchewan",
+     "source": "fiscal.ai",
+     "url": "https://www.newswire.ca/news-releases/elahere-r-now-publicly-listed-in-quebec-and-saskatchewan-for-eligible-patients-with-platinum-resistant-ovarian-cancer-808123807.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T01:01:16Z",
+     "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Findings",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T22:31:42Z",
+     "headline": "Allergan Aesthetics Announces 'Collagen Conversations' Research Study",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/allergan-aesthetics---percepcoes-sobre-o-colageno-na-pesquisa-collagen-conversations-302953068.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T12:31:21Z",
+     "headline": "Morgan Stanley Removes AbbVie from List of Recommended Stocks",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/news/post/1006139199/global-research-highlights-morgan-stanley-us-equity-correction-has-ended",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "AMGN",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 466.48,
+   "price": 466.48,
+   "gap": null,
+   "ret_5d": 0.06978557504873306,
+   "ret_20d": 0.0008152756919115323,
+   "sma20": 461.44300000000004,
+   "sma50": 439.1605,
+   "trend": "up",
+   "atr_pct": 0.023183508097116393,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.906734231Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "GILD",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 175.19,
+   "price": 175.19,
+   "gap": null,
+   "ret_5d": 0.052634741332692414,
+   "ret_20d": 0.024802573852003462,
+   "sma20": 170.5205,
+   "sma50": 159.9926,
+   "trend": "up",
+   "atr_pct": 0.022934283594138585,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:52.082663008Z",
+   "news": [
+    {
+     "time": "2026-11-30T21:31:54Z",
+     "headline": "Hetero Begins Shipping Generic Lenacapavir to Africa",
+     "source": "fiscal.ai",
+     "url": "https://www.africatradenews.com/news/zambia-hetero-launches-generic-hiv-prevention-drug-also-targeting-uganda-and-zimbabwe",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T21:31:54Z",
+     "headline": "Gilead Sciences CEO Participates in National AIDS Memorial Gala",
+     "source": "fiscal.ai",
+     "url": "https://www.einpresswire.com/article/959714601/mayor-daniel-lurie-scott-wiener-and-gilead-ceo-daniel-o-day-to-join-national-aids-memorial-for-light-in-the-grove",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T13:01:35Z",
+     "headline": "Gilead Sciences Hong Kong Supports Breast Cancer Awareness Exhibition",
+     "source": "fiscal.ai",
+     "url": "https://www.media-outreach.com/news/hong-kong/2026/11/30/505171/%E5%85%A8%E7%90%83%E8%8F%AF%E2%BC%88%E4%B9%B3%E7%99%8C%E7%B5%84%E7%B9%94%E8%81%AF%E7%9B%9F20%E9%80%B1%E5%B9%B4%E5%91%88%E7%8D%BB%EF%BC%9A-%E3%80%8C%E5%9B%A0%E7%82%BA%E6%82%A8%EF%BC%8C%E6%88%91/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "ISRG",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 428.745,
+   "price": 428.745,
+   "gap": null,
+   "ret_5d": 0.07321743701423045,
+   "ret_20d": -0.007833290907828694,
+   "sma20": 437.841,
+   "sma50": 427.98510000000005,
+   "trend": "mixed",
+   "atr_pct": 0.031415610011278766,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:56.132618453Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:47Z",
+     "headline": "Intuitive Surgical to Invest $88.8 Million in First Manufacturing Facility in India",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/intuitive-surgical-to-invest-88-8-million-in-first-manufacturing-facility-in-india-ce7851dedd8df625",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "VRTX",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 518.1,
+   "price": 518.1,
+   "gap": null,
+   "ret_5d": 0.006224570057973056,
+   "ret_20d": -0.07324097344578695,
+   "sma20": 540.6835,
+   "sma50": 525.7306,
+   "trend": "mixed",
+   "atr_pct": 0.035134557586786894,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:53.295976104Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "MRNA",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 243.88,
+   "price": 243.88,
+   "gap": null,
+   "ret_5d": 0.24970535485523948,
+   "ret_20d": 0.10054151624548746,
+   "sma20": 228.6165,
+   "sma50": 215.53509999999997,
+   "trend": "up",
+   "atr_pct": 0.06437152932355492,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:55.154592247Z",
+   "news": [
+    {
+     "time": "2026-12-01T11:31:57Z",
+     "headline": "Jefferies Adjusts Price Target on Moderna to $200 From $215",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-moderna-to-200-from-215-ce7851dfdd8cf421",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "CVS",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 3.32% of price)",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 82.47,
+   "price": 82.47,
+   "gap": null,
+   "ret_5d": 0.019847894639213548,
+   "ret_20d": -0.08600243821345455,
+   "sma20": 84.56025,
+   "sma50": 87.3408,
+   "trend": "down",
+   "atr_pct": 0.03324152505673062,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.557004712Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "XOM",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 161.45,
+   "price": 161.45,
+   "gap": null,
+   "ret_5d": 0.009125570348146539,
+   "ret_20d": -0.13782975542027132,
+   "sma20": 165.16525,
+   "sma50": 168.77259999999998,
+   "trend": "down",
+   "atr_pct": 0.021174180418528536,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.466886554Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:53Z",
+     "headline": "BNP Paribas Adjusts Price Target on Exxon Mobil",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-exxon-mobil-to-165-from-160-ce7851dedd80f72c",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:32:33Z",
+     "headline": "Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027",
+     "source": "fiscal.ai",
+     "url": "https://uk.marketscreener.com/news/exxon-mobil-qatarenergy-s-golden-pass-lng-train-2-seen-delayed-to-q1-2027-ce7851dfda8ef52d",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "CVX",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 212.075,
+   "price": 212.075,
+   "gap": null,
+   "ret_5d": 0.017414665739163837,
+   "ret_20d": -0.10000424376167039,
+   "sma20": 213.61125,
+   "sma50": 215.1686,
+   "trend": "down",
+   "atr_pct": 0.020373520149542787,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:56.787696169Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:59Z",
+     "headline": "BNP Paribas Adjusts Price Target on Chevron",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-chevron-to-240-from-224-ce7851dedd80f721",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:31:12Z",
+     "headline": "SEAMEO and Chevron Partner to Boost STEM Education and Regional Health Initiatives",
+     "source": "fiscal.ai",
+     "url": "https://www.prnewswire.com/apac/news-releases/seameo-and-chevron-partner-to-boost-stem-education-and-regional-health-initiatives-302953766.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T16:02:09Z",
+     "headline": "Chevron Commences Drilling Exploration Well Offshore Namibia",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/chevron-commences-drilling-exploration-well-offshore-namibia-ce7851dede88f32d",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:59Z",
+     "headline": "Woodside Energy Completes Asset Swap With Chevron",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/woodside-energy-completes-asset-swap-with-chevron-ce7851deda80fe24",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "OXY",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 55.12,
+   "price": 55.12,
+   "gap": null,
+   "ret_5d": 0.02263450834879399,
+   "ret_20d": -0.1386154086576028,
+   "sma20": 56.14825,
+   "sma50": 58.5054,
+   "trend": "down",
+   "atr_pct": 0.027952000829359322,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.727357947Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "COP",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 138.49,
+   "price": 138.49,
+   "gap": null,
+   "ret_5d": 0.01673885911460249,
+   "ret_20d": -0.1010061668289517,
+   "sma20": 137.6585,
+   "sma50": 137.4418,
+   "trend": "up",
+   "atr_pct": 0.025166850623562293,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.788271139Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "SLB",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "below its 20- and 50-day averages; long breakouts fight the trend"
+   ],
+   "prior_close": 49.42,
+   "price": 49.42,
+   "gap": null,
+   "ret_5d": 0.07668845315904149,
+   "ret_20d": -0.08047260210252105,
+   "sma20": 49.57475,
+   "sma50": 50.1844,
+   "trend": "down",
+   "atr_pct": 0.03210094235994683,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.987608791Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "BA",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 171.005,
+   "price": 171.005,
+   "gap": null,
+   "ret_5d": 0.09660766961651923,
+   "ret_20d": -0.0032931165122107586,
+   "sma20": 168.606,
+   "sma50": 180.31150000000002,
+   "trend": "mixed",
+   "atr_pct": 0.027806204496944546,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.598576412Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:43Z",
+     "headline": "Naval Air Systems Command Awards V-22 Support Contract to Bell Boeing",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/bell-boeing-joint-project-office-was-awarded-a-new-government-contract-mv-22-e60ef1241b595c46aa89a30a6199804f",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T22:31:50Z",
+     "headline": "The Boeing Company Awarded Government Contract for Corrosion Inhibited Primer",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/the-boeing-company-was-awarded-a-new-government-contract-elastomeric-non-9317d530e4ee5d2184f3df0cbd434b82",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T19:02:22Z",
+     "headline": "Moody's Affirms Boeing's Baa3 Senior Unsecured Rating with Positive Outlook",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/boeing-s-baa3-senior-unsecured-rating-affirmed-by-moody-s-with-a-positive-outlook-ce7851ded18ef427",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "CAT",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 572.285,
+   "price": 572.285,
+   "gap": null,
+   "ret_5d": 0.1211601755348326,
+   "ret_20d": -0.08106524077909982,
+   "sma20": 572.198,
+   "sma50": 690.3408000000001,
+   "trend": "mixed",
+   "atr_pct": 0.04670687307398035,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.655508092Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:46Z",
+     "headline": "Caterpillar Adopts NVIDIA AI Models for Autonomous Construction Machinery",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006269989",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "DE",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "volatility expanding (ATR 3.35% of price)"
+   ],
+   "prior_close": 659.19,
+   "price": 659.19,
+   "gap": null,
+   "ret_5d": 0.08191636029411775,
+   "ret_20d": -0.023841608790297397,
+   "sma20": 657.6542499999999,
+   "sma50": 659.8751,
+   "trend": "mixed",
+   "atr_pct": 0.03350323882340446,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:51.518062636Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "GE",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 331.82,
+   "price": 331.82,
+   "gap": null,
+   "ret_5d": 0.07135477205217611,
+   "ret_20d": 0.09941520467836251,
+   "sma20": 325.18425,
+   "sma50": 315.002,
+   "trend": "up",
+   "atr_pct": 0.02856970646736182,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.519184032Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:29Z",
+     "headline": "GE Aerospace to Deliver Additional F404-IN20 Engines to India",
+     "source": "fiscal.ai",
+     "url": "https://www.airtimes.my/2026/12/01/tentera-udara-india-bakal-terima-5-lagi-enjin-tejas-mk-1a-sebelum-akhir-tahun/",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T08:02:06Z",
+     "headline": "Intermonte Raises Target Price for Gefran",
+     "source": "fiscal.ai",
+     "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-gefran-intermonte-alza-target-price-202611301620024833",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "HON",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 228.16,
+   "price": 228.16,
+   "gap": null,
+   "ret_5d": 0.07238202669674765,
+   "ret_20d": 0.04485608957479448,
+   "sma20": 223.09949999999998,
+   "sma50": 216.96689999999998,
+   "trend": "up",
+   "atr_pct": 0.02516404528150671,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.146098222Z",
+   "news": [
+    {
+     "time": "2026-11-30T13:01:57Z",
+     "headline": "Honeywell Technologies Appoints Udit Batra to Board of Directors",
+     "source": "fiscal.ai",
+     "url": "https://www.businesswire.com/newsroom",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "LMT",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 610.48,
+   "price": 610.48,
+   "gap": null,
+   "ret_5d": 0.07950205120950637,
+   "ret_20d": -0.041813159216474105,
+   "sma20": 594.39625,
+   "sma50": 564.6909,
+   "trend": "up",
+   "atr_pct": 0.02299478630398563,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:57.107810294Z",
+   "news": [
+    {
+     "time": "2026-12-01T01:01:45Z",
+     "headline": "Lockheed Martin Secures $1.8 Billion Navy Contract and $47 Million Modification",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/dow-jones/202611308954/lockheed-martin-unit-wins-18-billion-navy-contract",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T00:02:39Z",
+     "headline": "Lockheed Martin Awarded $46.9 Million US Navy Contract Modification",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/lockheed-martin-receives-46-9-million-us-navy-contract-modification-ce7851dfd988f521",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:52Z",
+     "headline": "Lockheed Martin Partners with EPFL for Semiconductor and Sustainable Fuel Projects",
+     "source": "fiscal.ai",
+     "url": "https://www.myscience.ch/de/news/wire/les_affaires_compensatoires_renforcent_la_haute_technologie_suisse-2026-epfl",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "RTX",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 198.97,
+   "price": 198.97,
+   "gap": null,
+   "ret_5d": 0.045339918041399585,
+   "ret_20d": -0.004403302476857607,
+   "sma20": 196.95975,
+   "sma50": 192.601,
+   "trend": "up",
+   "atr_pct": 0.02181592343425783,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:51.110481862Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "UPS",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 113.54,
+   "price": 113.54,
+   "gap": null,
+   "ret_5d": 0.06896389398860814,
+   "ret_20d": 0.04867460977186666,
+   "sma20": 110.758,
+   "sma50": 102.6067,
+   "trend": "up",
+   "atr_pct": 0.021704119378947635,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.7725553Z",
+   "news": [],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "FDX",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 315.965,
+   "price": 315.965,
+   "gap": null,
+   "ret_5d": 0.03935855263157895,
+   "ret_20d": 0.010037560936625889,
+   "sma20": 316.77425,
+   "sma50": 303.2779,
+   "trend": "mixed",
+   "atr_pct": 0.02252057755040682,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:58.02804775Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:33:00Z",
+     "headline": "Wells Fargo Initiates Coverage of FedEx Freight",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/wells-fargo-initiates-fedex-freight-at-overweight-with-160-price-target-ce7851dedd81f32d",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "UNP",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 299.055,
+   "price": 299.055,
+   "gap": null,
+   "ret_5d": 0.04124160022283352,
+   "ret_20d": -0.01613699170943539,
+   "sma20": 298.40675,
+   "sma50": 289.4582,
+   "trend": "up",
+   "atr_pct": 0.020102608932422796,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:52.505181655Z",
+   "news": [
+    {
+     "time": "2026-11-30T19:01:48Z",
+     "headline": "Union Pacific Recognizes 16 Customers and Suppliers with 2026 Sustainability Partner Awards",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/union-pacific-recognizes-16-customers-suppliers-with-sustainability-partner-b1229a7e99c95e28a517527d25e2a0a9",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "T",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "earnings headline overnight; check whether it reports today"
+   ],
+   "prior_close": 23.1,
+   "price": 23.1,
+   "gap": null,
+   "ret_5d": 0.034482758620689724,
+   "ret_20d": 0.07767669699090285,
+   "sma20": 22.19075,
+   "sma50": 22.9162,
+   "trend": "mixed",
+   "atr_pct": 0.01969696969696969,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.73122483Z",
+   "news": [
+    {
+     "time": "2026-11-30T22:31:43Z",
+     "headline": "AT&T Announces Fourth-Quarter 2026 Earnings Release Date",
+     "source": "fiscal.ai",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261130da08170/att-to-release-fourth-quarter-2026-earnings-on-jan-27",
+     "earnings": true,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T11:31:53Z",
+     "headline": "Arete Downgrades AT&T to Sell",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/arete-downgrades-at-t-to-sell-price-target-is-19-ce7851dedd81f12d",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.5
+  },
+  {
+   "symbol": "VZ",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 47.17,
+   "price": 47.17,
+   "gap": null,
+   "ret_5d": 0.01386351423965615,
+   "ret_20d": 0.05419599955302279,
+   "sma20": 46.333999999999996,
+   "sma50": 45.5681,
+   "trend": "up",
+   "atr_pct": 0.019579635967170446,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.697310244Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:34Z",
+     "headline": "Arete Downgrades Verizon Communications to Neutral",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/arete-downgrades-verizon-communications-to-neutral-price-target-is-50-ce7851dedd81f026",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:31:35Z",
+     "headline": "Verizon Divests Stockholm Data Center to nLighten",
+     "source": "fiscal.ai",
+     "url": "https://datacentremagazine.com/news/why-nlighten-is-expanding-operations-into-stockholm-sweden",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "TMUS",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 169.06,
+   "price": 169.06,
+   "gap": null,
+   "ret_5d": 0.020955371701189662,
+   "ret_20d": 0.08025559105431301,
+   "sma20": 165.81925,
+   "sma50": 161.4823,
+   "trend": "up",
+   "atr_pct": 0.025346030994913085,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:43.033361338Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:32:41Z",
+     "headline": "Arete Research Adjusts Price Target on T-Mobile US",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/arete-research-adjusts-price-target-on-t-mobile-us-to-220-from-258-ce7851dedc8bf225",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-12-01T11:31:29Z",
+     "headline": "T-Mobile, Nokia, and NVIDIA Deploy Physical AI Applications on Commercial Network",
+     "source": "fiscal.ai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-11-30T19:01:34Z",
+     "headline": "T-Mobile US CEO to Present at UBS Global Media and Communications Conference",
+     "source": "fiscal.ai",
+     "url": "https://newsfilter.io/articles/t-mobile-us-inc-to-present-at-the-ubs-global-media-and-communications-conference-3be30edfd58055419f827d434826c344",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "KO",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 95.96,
+   "price": 95.96,
+   "gap": null,
+   "ret_5d": -0.010721649484536133,
+   "ret_20d": 0.019549511262218378,
+   "sma20": 96.97725,
+   "sma50": 92.66650000000001,
+   "trend": "mixed",
+   "atr_pct": 0.01754079080569286,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.730368975Z",
+   "news": [
+    {
+     "time": "2026-12-01T12:31:28Z",
+     "headline": "Investor Michael Burry Discloses Short Position in The Coca-Cola Company",
+     "source": "fiscal.ai",
+     "url": "https://www.moomoo.com/hans/news/post/1006258926",
+     "earnings": false,
+     "catalyst": false
+    },
+    {
+     "time": "2026-12-01T11:31:19Z",
+     "headline": "Innocent Drinks Joins Consortium to Advance Sustainable Strawberry Sourcing in Egypt",
+     "source": "fiscal.ai",
+     "url": "https://www.einpresswire.com/article/959838293/d-hler-danone-and-innocent-drinks-launch-pioneering-consortium-to-improve-livelihoods-advance-innovation-and-build-resilience-in-egypt-s",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "PEP",
+   "verdict": "ok",
+   "why": [
+    "no premarket trade yet, gap unknown"
+   ],
+   "prior_close": 142.12,
+   "price": 142.12,
+   "gap": null,
+   "ret_5d": 0.011026534822508482,
+   "ret_20d": 0.034841810172206555,
+   "sma20": 142.25,
+   "sma50": 135.0112,
+   "trend": "mixed",
+   "atr_pct": 0.02204374572795627,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.742470389Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:35Z",
+     "headline": "PepsiCo Announces Agricultural Investment in Tamil Nadu, India",
+     "source": "fiscal.ai",
+     "url": "https://www.agronews.gr/branding/etairika-nea/232258/h-pepsico-ependuei-94-ekat-dolaria-gia-nea-monada-snak-stin-india/",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.0
+  },
+  {
+   "symbol": "PG",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 172.96,
+   "price": 172.96,
+   "gap": null,
+   "ret_5d": 0.0200518990327907,
+   "ret_20d": 0.07049576035155058,
+   "sma20": 169.1065,
+   "sma50": 159.4157,
+   "trend": "up",
+   "atr_pct": 0.0152058279370953,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:56.31827033Z",
+   "news": [
+    {
+     "time": "2026-11-30T11:31:53Z",
+     "headline": "TD Cowen Upgrades Procter & Gamble to Buy",
+     "source": "fiscal.ai",
+     "url": "https://www.marketscreener.com/news/td-cowen-upgrades-procter-gamble-to-buy-price-target-is-193-ce7851dedd81f426",
+     "earnings": false,
+     "catalyst": true
+    },
+    {
+     "time": "2026-11-30T12:31:32Z",
+     "headline": "Caprock Group LLC Reduces Position in The Procter & Gamble Company",
+     "source": "fiscal.ai",
+     "url": "https://insurancenewsnet.com/oarticle/caprock-group-llc-sells-57824-shares-of-procter-gamble-company-the-pg",
+     "earnings": false,
+     "catalyst": false
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  },
+  {
+   "symbol": "NEE",
+   "verdict": "caution",
+   "why": [
+    "no premarket trade yet, gap unknown",
+    "headline catalyst overnight"
+   ],
+   "prior_close": 84.95,
+   "price": 84.95,
+   "gap": null,
+   "ret_5d": 0.017121647509578564,
+   "ret_20d": 0.014207258834765923,
+   "sma20": 85.4265,
+   "sma50": 81.3405,
+   "trend": "mixed",
+   "atr_pct": 0.014781804422769693,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.416133735Z",
+   "news": [
+    {
+     "time": "2026-12-01T00:01:51Z",
+     "headline": "Dominion Energy and NextEra Energy Present Final Merger Arguments to Virginia Regulators",
+     "source": "fiscal.ai",
+     "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
+     "earnings": false,
+     "catalyst": true
+    }
+   ],
+   "traded": false,
+   "in_play": 0.25
+  }
+ ],
+ "in_play": [],
+ "sectors": {
+  "XLK": {
+   "prior_close": 161.74,
+   "price": 161.74,
+   "gap": null,
+   "ret_5d": 0.08455709783410459,
+   "ret_20d": -0.09894150417827297,
+   "sma20": 165.571,
+   "sma50": 181.7708,
+   "trend": "down",
+   "atr_pct": 0.044705788832164514,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.731172045Z"
+  },
+  "SMH": {
+   "prior_close": 448.43,
+   "price": 448.43,
+   "gap": null,
+   "ret_5d": 0.1205287422381589,
+   "ret_20d": -0.14238448592411257,
+   "sma20": 466.68275000000006,
+   "sma50": 536.1517,
+   "trend": "down",
+   "atr_pct": 0.06796888190862725,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.985593584Z"
+  },
+  "XLC": {
+   "prior_close": 109.26,
+   "price": 109.26,
+   "gap": null,
+   "ret_5d": 0.09227231830450866,
+   "ret_20d": 0.0935842258032229,
+   "sma20": 105.32025000000002,
+   "sma50": 107.9249,
+   "trend": "mixed",
+   "atr_pct": 0.022972725608639957,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.126693097Z"
+  },
+  "XLY": {
+   "prior_close": 120.23,
+   "price": 120.23,
+   "gap": null,
+   "ret_5d": 0.06852115179523643,
+   "ret_20d": 0.04203501473392279,
+   "sma20": 118.58025,
+   "sma50": 114.87729999999999,
+   "trend": "up",
+   "atr_pct": 0.022207435748149387,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.097336525Z"
+  },
+  "XLF": {
+   "prior_close": 56.84,
+   "price": 56.84,
+   "gap": null,
+   "ret_5d": 0.040835011902581986,
+   "ret_20d": 0.0054838139041217815,
+   "sma20": 57.224000000000004,
+   "sma50": 55.882799999999996,
+   "trend": "mixed",
+   "atr_pct": 0.016801548205489097,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.935445935Z"
+  },
+  "XLI": {
+   "prior_close": 166.92,
+   "price": 166.92,
+   "gap": null,
+   "ret_5d": 0.06712696586114308,
+   "ret_20d": -0.0029865010154103144,
+   "sma20": 165.73624999999998,
+   "sma50": 167.3894,
+   "trend": "mixed",
+   "atr_pct": 0.021447399952072854,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T21:00:00.000051916Z"
+  },
+  "XLE": {
+   "prior_close": 62.2,
+   "price": 62.2,
+   "gap": null,
+   "ret_5d": 0.026741498844503164,
+   "ret_20d": -0.11142857142857143,
+   "sma20": 62.625,
+   "sma50": 64.3348,
+   "trend": "down",
+   "atr_pct": 0.021773082223242986,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.848626841Z"
+  },
+  "XLV": {
+   "prior_close": 183.29,
+   "price": 183.29,
+   "gap": null,
+   "ret_5d": 0.03355137024923871,
+   "ret_20d": -0.008707409410492195,
+   "sma20": 184.783,
+   "sma50": 178.0115,
+   "trend": "mixed",
+   "atr_pct": 0.017994512988784378,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:00:00.016224451Z"
+  },
+  "XLP": {
+   "prior_close": 91.19,
+   "price": 91.19,
+   "gap": null,
+   "ret_5d": 0.007512981990940082,
+   "ret_20d": 0.01979422947886378,
+   "sma20": 91.20425,
+   "sma50": 87.21379999999999,
+   "trend": "mixed",
+   "atr_pct": 0.014929581877712168,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.727473285Z"
+  },
+  "XLU": {
+   "prior_close": 43.55,
+   "price": 43.55,
+   "gap": null,
+   "ret_5d": 0.019428838951310867,
+   "ret_20d": 0.0023014959723819395,
+   "sma20": 43.5435,
+   "sma50": 42.1514,
+   "trend": "up",
+   "atr_pct": 0.012030506806626212,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T20:59:59.063144996Z"
+  }
+ },
+ "macro": {
+  "IWM": {
+   "prior_close": 273.55,
+   "price": 273.55,
+   "gap": null,
+   "ret_5d": 0.0655578061701465,
+   "ret_20d": -0.02083258760783191,
+   "sma20": 273.596,
+   "sma50": 276.7153,
+   "trend": "down",
+   "atr_pct": 0.020991200355119227,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.852643448Z"
+  },
+  "DIA": {
+   "prior_close": 507.57,
+   "price": 507.57,
+   "gap": null,
+   "ret_5d": 0.0547347422230533,
+   "ret_20d": -0.01823984526112188,
+   "sma20": 511.00550000000004,
+   "sma50": 514.8583,
+   "trend": "down",
+   "atr_pct": 0.017058871541997016,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:57.823253891Z"
+  },
+  "TLT": {
+   "prior_close": 81.49,
+   "price": 80.37,
+   "gap": -0.013744017670879738,
+   "ret_5d": 0.0007368291784353165,
+   "ret_20d": -0.004398289554062296,
+   "sma20": 81.02324999999999,
+   "sma50": 80.127,
+   "trend": "up",
+   "atr_pct": 0.010150237540101326,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:19:24.729559886Z"
+  },
+  "UUP": {
+   "prior_close": 29.835,
+   "price": 29.84,
+   "gap": null,
+   "ret_5d": 0.006918663516706003,
+   "ret_20d": 0.028438469493278218,
+   "sma20": 29.39475,
+   "sma50": 29.0994,
+   "trend": "up",
+   "atr_pct": 0.004225621872680697,
+   "vol_expanding": false,
+   "price_time": "2026-11-30T21:11:38.774366659Z"
+  },
+  "GLD": {
+   "prior_close": 332.16,
+   "price": 332.16,
+   "gap": null,
+   "ret_5d": 0.028422812558053234,
+   "ret_20d": -0.0664680587954245,
+   "sma20": 351.15025,
+   "sma50": 368.38669999999996,
+   "trend": "down",
+   "atr_pct": 0.0259922068538398,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.550562337Z"
+  },
+  "USO": {
+   "prior_close": 137.455,
+   "price": 140.25,
+   "gap": 0.020333927467170998,
+   "ret_5d": -0.015717866093805877,
+   "ret_20d": -0.18598247068577523,
+   "sma20": 142.603,
+   "sma50": 149.6718,
+   "trend": "down",
+   "atr_pct": 0.03143886051019293,
+   "vol_expanding": false,
+   "price_time": "2026-12-01T13:05:29.738640019Z"
+  },
+  "VIXY": {
+   "prior_close": 20.27,
+   "price": 20.27,
+   "gap": null,
+   "ret_5d": -0.22485659655831736,
+   "ret_20d": 0.10073309801792019,
+   "sma20": 20.208750000000002,
+   "sma50": 18.194200000000002,
+   "trend": "up",
+   "atr_pct": 0.1135386567058989,
+   "vol_expanding": true,
+   "price_time": "2026-11-30T20:59:59.088084147Z"
+  }
+ },
+ "market_news": [
+  {
+   "time": "2026-12-01T13:02:53Z",
+   "headline": "JD.com Plans to Delist CECONOMY from Frankfurt Stock Exchange",
+   "symbols": [
+    "CEC"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:52Z",
+   "headline": "Scotiabank and Scene+ Recognized in 2026 Canada's Choice Awards",
+   "symbols": [
+    "BNS"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:51Z",
+   "headline": "Jefferies Raises Price Target for Bavarian Nordic",
+   "symbols": [
+    "BAVA"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:49Z",
+   "headline": "Pernod Ricard Petitions India's Supreme Court to Lift New Delhi Sales Ban",
+   "symbols": [
+    "RI"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:48Z",
+   "headline": "Sampo Reduces Stake in NOBA Bank Group to 4.9% via \u20ac217 Million Share Sale",
+   "symbols": [
+    "NOBA"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:29Z",
+   "headline": "RWE and TotalEnergies to Merge Three Wind Projects into 5-GW Offshore Hub",
+   "symbols": [
+    "RWE"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:28Z",
+   "headline": "Share Transfer Involving RATIONAL Aktiengesellschaft",
+   "symbols": [
+    "RAA"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:26Z",
+   "headline": "Bernstein Research Maintains 'Outperform' Rating on Jungheinrich",
+   "symbols": [
+    "JUN3"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:25Z",
+   "headline": "JP Morgan Lowers Price Target for A.P. M\u00f8ller - M\u00e6rsk",
+   "symbols": [
+    "MAERSK.B"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:24Z",
+   "headline": "Metzler Adjusts Siemens Energy Forecasts",
+   "symbols": [
+    "ENR"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:24Z",
+   "headline": "Siemens, Nvidia, and Stulz Collaborate on AI Data Center Infrastructure",
+   "symbols": [
+    "ENR"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:21Z",
+   "headline": "Zurich Airport Reports Decline in November Flight Movements",
+   "symbols": [
+    "FHZN"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:21Z",
+   "headline": "Bernstein Raises Price Target for Pandora",
+   "symbols": [
+    "PNDORA"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:21Z",
+   "headline": "Large US Health System Completes First Phase of Sectra One Cloud Go-Live",
+   "symbols": [
+    "SECT.B"
+   ]
+  },
+  {
+   "time": "2026-12-01T13:02:21Z",
+   "headline": "Stellantis Completes Sale of Free2move Car-Sharing Business to Mutares",
+   "symbols": [
+    "STLA"
+   ]
+  }
+ ],
+ "movers": {
+  "gainers": [
+   {
+    "change": 139.06,
+    "percent_change": 253.85,
+    "price": 193.84,
+    "symbol": "SLGL"
+   },
+   {
+    "change": 13.79,
+    "percent_change": 119.81,
+    "price": 25.3,
+    "symbol": "WSTNU"
+   },
+   {
+    "change": 9.78,
+    "percent_change": 92,
+    "price": 20.41,
+    "symbol": "SMMT"
+   }
+  ],
+  "losers": []
+ },
+ "smart_money": []
+}
