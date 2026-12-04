@@ -1,0 +1,34 @@
+date,symbol,event,timing,source
+2026-10-22,ALL,Initial jobless claims 8:30 ET,pre,investrade.com weekly calendar
+2026-10-23,ALL,Flash PMIs and UMich inflation expectations,pre,vault Market-Research 2026-10-20
+2026-10-28,ALL,FOMC decision 2:00 ET (press conference 2:30),during,mitrade.com and stocktwits.com week-ahead previews 2026-10-25
+2026-10-28,GOOGL,Earnings,after,stocktwits.com week-ahead preview 2026-10-25
+2026-10-28,MSFT,Earnings,after,stocktwits.com week-ahead preview 2026-10-25
+2026-10-29,AMZN,Earnings (confirmed; call 5:00 ET),after,aboutamazon.com Q3 2026 announcement
+2026-11-02,AAPL,Earnings,after,stocktwits.com week-ahead 2026-11-01
+2026-11-02,ALL,ISM Manufacturing PMI 10:00 ET,during,moomoo.com week-ahead preview 2026-11-01
+2026-11-02,PLTR,Earnings,after,stocktwits.com week-ahead 2026-11-01
+2026-11-03,ALL,US midterm elections (markets open),during,fxempire.com week-ahead 2026-11-01
+2026-11-03,AMD,Earnings (confirmed; call 5:00 ET),after,finance.yahoo.com live blog 2026-11-03 and tradingkey.com
+2026-11-03,SMCI,Earnings,after,stocktwits.com week-ahead 2026-11-01
+2026-11-04,ALL,ISM Services PMI 10:00 ET,during,shattered.io week-ahead 2026-11-01
+2026-11-05,ALL,Initial jobless claims 8:30 ET (consensus ~197K),pre,finwire.io five-things 2026-11-05
+2026-11-06,ALL,October jobs report 8:30 ET,pre,stocktwits.com week-ahead 2026-11-01
+2026-11-10,ALL,October CPI 8:30 ET,pre,thestreet.com and coincentral.com week-ahead 2026-11-08
+2026-11-13,ALL,PPI 8:30 ET (day per one preview; unconfirmed),pre,coincentral.com week-ahead 2026-11-08
+2026-11-17,NVDA,Earnings (confirmed; after the close),after,Reuters via investing.com 2026-11-16
+2026-11-18,ALL,FOMC minutes 2:00 ET,during,stockchartistry.substack.com week preview (unconfirmed)
+2026-11-18,PANW,earnings,after,Alpaca news 2026-11-18 21:32 UTC: Palo Alto Networks Reports Q1 Fiscal 2027 Earnings
+2026-11-19,ALL,Anthropic IPO first trade on Nasdaq,intraday,MarketScreener 2026-11-19: priced at $83 above $70-78 range
+2026-11-19,ALL,jobless claims,08:30,weekly DOL release (Thursday schedule; unconfirmed)
+2026-11-19,WMT,earnings,before,Alpaca news 2026-11-19 12:31 UTC: Walmart Raises Fiscal Year Guidance Amid 3Q Earnings Beat
+2026-11-24,DELL,earnings,after,ifyouspent.com Thanksgiving-week earnings preview (call 3:30 pm CT; confirm on IR)
+2026-11-25,ALL,PCE inflation,08:30,CNBC/rallies.ai 2026-11-24 premarket: traders watching Wednesday PCE (time unconfirmed)
+2026-11-25,DE,earnings,before,ifyouspent.com preview citing Deere 11-11 notice (call 9:00 am CT)
+2026-11-26,ALL,Thanksgiving market closed,all day,NYSE holiday calendar (standard schedule)
+2026-11-27,ALL,half day close 13:00 ET,13:00,NYSE holiday calendar (standard schedule)
+2026-12-01,ALL,ISM Manufacturing + JOLTS,10:00,Investing.com/Yahoo 2026-12-01 premarket: ISM and job openings data today
+2026-12-01,ALL,Jensen Huang Senate testimony,intraday,Investing.com / Premarket Daily 2026-12-01 (time unconfirmed)
+2026-12-04,ALL,jobs report,08:30,BLS schedule bls.gov/schedule/2026/12_sched_list.htm (confirmed)
+2026-12-10,ALL,CPI,08:30,BLS schedule bls.gov/schedule/2026/12_sched_list.htm
+2026-12-15,ALL,PPI,08:30,BLS schedule bls.gov/schedule/2026/12_sched_list.htm

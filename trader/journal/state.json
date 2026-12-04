@@ -1,0 +1,118 @@
+{
+ "day": "2026-11-30",
+ "week": "2026-W49",
+ "day_pnl": -1.8895639999999752,
+ "week_pnl": -1.8895639999999752,
+ "day_losses": 4,
+ "traded_today": [
+  "sip_orb:DELL",
+  "sip_orb:MU",
+  "sip_orb:SNOW",
+  "control:GOOGL",
+  "control:MSFT",
+  "control:QQQ",
+  "control:SPY"
+ ],
+ "seen_orders": [
+  "halt:2026-10-28",
+  "halt:2026-10-29",
+  "halt:2026-11-02",
+  "halt:2026-11-03",
+  "halt:2026-11-04"
+ ],
+ "open": {},
+ "entries": 4,
+ "learning_tried": false,
+ "strat_losses": {
+  "sip_orb": 3,
+  "noise": 1
+ },
+ "sip_watch": [
+  {
+   "symbol": "LULU",
+   "hi": 106.74,
+   "lo": 104.48,
+   "atr": 4.2961,
+   "rvol": 3.26,
+   "green": false
+  },
+  {
+   "symbol": "ABBV",
+   "hi": 294.45,
+   "lo": 292.125,
+   "atr": 6.175,
+   "rvol": 2.93,
+   "green": false
+  },
+  {
+   "symbol": "TMUS",
+   "hi": 169.79,
+   "lo": 167.21,
+   "atr": 4.5639,
+   "rvol": 2.92,
+   "green": false
+  },
+  {
+   "symbol": "VZ",
+   "hi": 47.33,
+   "lo": 46.68,
+   "atr": 0.9029,
+   "rvol": 2.88,
+   "green": false
+  },
+  {
+   "symbol": "MRNA",
+   "hi": 246.48,
+   "lo": 236.54,
+   "atr": 16.1204,
+   "rvol": 2.64,
+   "green": true
+  },
+  {
+   "symbol": "SNOW",
+   "hi": 285.82,
+   "lo": 282.325,
+   "atr": 15.7518,
+   "rvol": 2.58,
+   "green": true
+  },
+  {
+   "symbol": "DELL",
+   "hi": 331.24,
+   "lo": 325.23,
+   "atr": 36.9579,
+   "rvol": 2.27,
+   "green": true
+  },
+  {
+   "symbol": "MA",
+   "hi": 666.31,
+   "lo": 660.1,
+   "atr": 12.8779,
+   "rvol": 1.95,
+   "green": false
+  },
+  {
+   "symbol": "MU",
+   "hi": 688.3,
+   "lo": 670,
+   "atr": 69.825,
+   "rvol": 1.95,
+   "green": true
+  },
+  {
+   "symbol": "BKNG",
+   "hi": 149.5,
+   "lo": 148.685,
+   "atr": 5.0082,
+   "rvol": 1.87,
+   "green": false
+  }
+ ],
+ "flags": {
+  "grid": "15:30",
+  "feedcheck": true,
+  "noise_done": true,
+  "lasthalf_done": true
+ }
+}
